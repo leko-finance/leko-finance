@@ -1,16 +1,20 @@
-## Hi there 👋
+# Leko Finance v1.0
+Aplicativo web progressivo (PWA) instalável no Android.
 
-<!--
-**leko-finance/leko-finance** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Funcionalidades
+- Clientes e dados de contato / PIX.
+- Empréstimos semanais ou mensais.
+- Taxa por período, cálculo automático de parcelas fixas (Price) ou valor manual.
+- Cronograma de vencimentos, pagamentos parciais e totais.
+- Painel de emprestado, previsto, recebido, saldo e atraso.
+- Demonstrativo por empréstimo: abrir detalhes > PDF > Salvar como PDF na impressão do navegador.
+- Backup e restauração em JSON.
+- Cache offline após a primeira abertura.
 
-Here are some ideas to get you started:
+## Instalar no Android
+A publicação precisa estar em HTTPS. Hospede os arquivos em um serviço de hospedagem estática (por exemplo, GitHub Pages ou Netlify). No Chrome Android, abra a URL e escolha menu ⋮ > Instalar app / Adicionar à tela inicial.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Não abra apenas o index.html por file://: o Service Worker exige HTTPS ou localhost.
+
+## Limitações da versão 1.0
+Dados locais no navegador do aparelho; sem autenticação, criptografia, sincronização em nuvem ou envio automático pelo WhatsApp. Faça backups regulares. Não é APK nativo; é uma PWA instalável.
